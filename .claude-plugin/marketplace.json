@@ -1,0 +1,17 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
+  "name": "aesthetic-frontend",
+  "version": "1.0.0",
+  "description": "25 curated frontend aesthetic systems, adjustable design dials, and deterministic anti-AI-slop linting for AI coding agents.",
+  "owner": {
+    "name": "YOUR_USERNAME"
+  },
+  "plugins": [
+    {
+      "name": "aesthetic-frontend",
+      "description": "25 selectable UI styles, density/boldness/motion/theme/corner/accent controls, interactive visual gallery picker, and slop_check.py contrast & anti-slop linter.",
+      "source": "./",
+      "category": "design"
+    }
+  ]
+}

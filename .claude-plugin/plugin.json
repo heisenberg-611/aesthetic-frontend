@@ -1,0 +1,21 @@
+{
+  "name": "aesthetic-frontend",
+  "displayName": "Aesthetic Frontend",
+  "description": "Design and build distinctive frontend UI with 25 curated styles, adjustable dial controls, an interactive visual picker, and an automated anti-AI-slop linter.",
+  "version": "1.0.0",
+  "author": {
+    "name": "YOUR_USERNAME"
+  },
+  "repository": "https://github.com/YOUR_USERNAME/aesthetic-frontend",
+  "license": "MIT",
+  "keywords": [
+    "frontend",
+    "ui-design",
+    "design-system",
+    "anti-slop",
+    "css-tokens",
+    "ai-skills",
+    "claude-code",
+    "cursor"
+  ]
+}
