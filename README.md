@@ -5,23 +5,25 @@
 **Stop shipping purple gradients and Inter.**  
 An open-source AI frontend skill with **25 distinct design systems**, **11 live tuning dials**, an **interactive visual style picker**, and a **deterministic anti-AI-slop linter**.
 
+[![Live Picker](https://img.shields.io/badge/live_picker-gallery.html-e0007a?style=for-the-badge)](https://htmlpreview.github.io/?https://github.com/heisenberg-611/aesthetic-frontend/blob/main/skills/aesthetic-frontend/assets/gallery.html)
 [![Skills.sh](https://img.shields.io/badge/skills.sh-compatible-111111?style=for-the-badge)](https://skills.sh)
 [![Styles](https://img.shields.io/badge/styles-25_curated-d40000?style=for-the-badge)](#-25-styles-across-6-families)
 [![Zero Deps](https://img.shields.io/badge/dependencies-zero-0f6b5c?style=for-the-badge)](#-automated-anti-slop-linter)
 [![License: MIT](https://img.shields.io/badge/license-MIT-1d3fbb?style=for-the-badge)](./LICENSE)
-[![GitHub Stars](https://img.shields.io/github/stars/YOUR_USERNAME/aesthetic-frontend?style=for-the-badge&color=ffb454)](https://github.com/YOUR_USERNAME/aesthetic-frontend/stargazers)
 
 ```bash
-npx skills add YOUR_USERNAME/aesthetic-frontend
+npx skills add heisenberg-611/aesthetic-frontend
 ```
 
 Works with **Claude Code**, **Cursor**, **Codex**, **Antigravity**, **Gemini CLI**, **Windsurf**, and any [Agent Skills](https://agentskills.io) compatible coding agent.
 
 <br />
 
-<img src="./assets/styles-preview.png" alt="Same UI prompt rendered across all 25 aesthetic-frontend styles" width="100%" />
+<a href="https://htmlpreview.github.io/?https://github.com/heisenberg-611/aesthetic-frontend/blob/main/skills/aesthetic-frontend/assets/gallery.html">
+  <img src="./assets/styles-preview.png" alt="Same UI prompt rendered across all 25 aesthetic-frontend styles" width="100%" />
+</a>
 
-*One prompt ("Borrow a drill for Saturday") rendered across all 25 built-in styles in [`gallery.html`](./skills/aesthetic-frontend/assets/gallery.html).*
+*One prompt ("Borrow a drill for Saturday") rendered across all 25 built-in styles in [`gallery.html`](https://htmlpreview.github.io/?https://github.com/heisenberg-611/aesthetic-frontend/blob/main/skills/aesthetic-frontend/assets/gallery.html) (click to open live preview).*
 
 </div>
 
@@ -50,30 +52,30 @@ Ask an AI agent to "make a clean modern UI" and you already know what comes back
 
 **Universal (recommended — via [skills.sh](https://skills.sh)):**
 ```bash
-npx skills add YOUR_USERNAME/aesthetic-frontend
+npx skills add heisenberg-611/aesthetic-frontend
 ```
 
 **Claude Code Plugin Marketplace:**
 ```text
-/plugin marketplace add YOUR_USERNAME/aesthetic-frontend
+/plugin marketplace add heisenberg-611/aesthetic-frontend
 /plugin install aesthetic-frontend@aesthetic-frontend
 ```
 
 **Manual install (any agent):**
 ```bash
 # Claude Code
-git clone https://github.com/YOUR_USERNAME/aesthetic-frontend.git /tmp/af && cp -r /tmp/af/skills/aesthetic-frontend ~/.claude/skills/
+git clone https://github.com/heisenberg-611/aesthetic-frontend.git /tmp/af && cp -r /tmp/af/skills/aesthetic-frontend ~/.claude/skills/
 
 # Antigravity / Agents standard (project or global)
-git clone https://github.com/YOUR_USERNAME/aesthetic-frontend.git /tmp/af && cp -r /tmp/af/skills/aesthetic-frontend ~/.agents/skills/
+git clone https://github.com/heisenberg-611/aesthetic-frontend.git /tmp/af && cp -r /tmp/af/skills/aesthetic-frontend ~/.agents/skills/
 
 # Cursor
-git clone https://github.com/YOUR_USERNAME/aesthetic-frontend.git /tmp/af && cp -r /tmp/af/skills/aesthetic-frontend .cursor/skills/
+git clone https://github.com/heisenberg-611/aesthetic-frontend.git /tmp/af && cp -r /tmp/af/skills/aesthetic-frontend .cursor/skills/
 ```
 
 ### 2. Pick a Style Visually (Optional)
 
-Open [`skills/aesthetic-frontend/assets/gallery.html`](./skills/aesthetic-frontend/assets/gallery.html) in your browser, dial in **Family**, **Density**, **Boldness**, **Motion**, **Theme**, **Corners**, and **Own accent**, then click **Copy**.
+Open [`gallery.html`](https://htmlpreview.github.io/?https://github.com/heisenberg-611/aesthetic-frontend/blob/main/skills/aesthetic-frontend/assets/gallery.html) (live GitHub HTML preview) or [`skills/aesthetic-frontend/assets/gallery.html`](./skills/aesthetic-frontend/assets/gallery.html) locally in your browser, dial in **Family**, **Density**, **Boldness**, **Motion**, **Theme**, **Corners**, and **Own accent**, then click **Copy**.
 
 Paste the generated line straight into your prompt:
 
@@ -215,11 +217,11 @@ New styles and sharper `slop_check.py` heuristics are welcome — see [CONTRIBUT
 
 ## Star History
 
-<a href="https://www.star-history.com/#YOUR_USERNAME/aesthetic-frontend&Date">
+<a href="https://www.star-history.com/#heisenberg-611/aesthetic-frontend&Date">
  <picture>
-   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=YOUR_USERNAME/aesthetic-frontend&type=Date&theme=dark" />
-   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/svg?repos=YOUR_USERNAME/aesthetic-frontend&type=Date" />
-   <img alt="Star History Chart" src="https://api.star-history.com/svg?repos=YOUR_USERNAME/aesthetic-frontend&type=Date" />
+   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=heisenberg-611/aesthetic-frontend&type=Date&theme=dark" />
+   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/svg?repos=heisenberg-611/aesthetic-frontend&type=Date" />
+   <img alt="Star History Chart" src="https://api.star-history.com/svg?repos=heisenberg-611/aesthetic-frontend&type=Date" />
  </picture>
 </a>
 

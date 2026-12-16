@@ -4,9 +4,9 @@
   "description": "Design and build distinctive frontend UI with 25 curated styles, adjustable dial controls, an interactive visual picker, and an automated anti-AI-slop linter.",
   "version": "1.0.0",
   "author": {
-    "name": "YOUR_USERNAME"
+    "name": "heisenberg-611"
   },
-  "repository": "https://github.com/YOUR_USERNAME/aesthetic-frontend",
+  "repository": "https://github.com/heisenberg-611/aesthetic-frontend",
   "license": "MIT",
   "keywords": [
     "frontend",
