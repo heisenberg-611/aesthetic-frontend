@@ -41,6 +41,17 @@ Read `styles/<id>.md` for the chosen style only.
 | `y2k` | Y2K Chrome | music, fashion drops, events |
 | `deco` | Art Deco | hotels, events, premium food |
 | `midcentury` | Mid-Century | furniture, food, community |
+| `arcade` | Arcade CRT | indie games, demos, retro dev tools |
+| `cassette` | Hi-Fi Cassette | audio apps, playlists, podcasts |
+| `web1` | Early Web | personal sites, wikis, directories |
+
+## Professional
+| id | Style | Best for |
+|---|---|---|
+| `executive` | Executive Slate | consulting, enterprise B2B, reports |
+| `docs` | Technical Docs | developer platforms, APIs, SDKs |
+| `fintech` | Private Ledger | finance, wealth, legal, compliance |
+| `workspace` | Precision Workspace | B2B SaaS, CRMs, client portals |
 
 ## Atmospheric
 | id | Style | Best for |

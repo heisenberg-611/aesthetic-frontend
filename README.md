@@ -3,11 +3,11 @@
 # aesthetic-frontend
 
 **Stop shipping purple gradients and Inter.**  
-An open-source AI frontend skill with **25 distinct design systems**, **11 live tuning dials**, an **interactive visual style picker**, and a **deterministic anti-AI-slop linter**.
+An open-source AI frontend skill with **32 distinct design systems**, **11 live tuning dials**, an **interactive visual style picker**, and a **deterministic anti-AI-slop linter**.
 
 [![Live Picker](https://img.shields.io/badge/live_picker-gallery.html-e0007a?style=for-the-badge)](https://htmlpreview.github.io/?https://github.com/heisenberg-611/aesthetic-frontend/blob/main/skills/aesthetic-frontend/assets/gallery.html)
 [![Skills.sh](https://img.shields.io/badge/skills.sh-compatible-111111?style=for-the-badge)](https://skills.sh)
-[![Styles](https://img.shields.io/badge/styles-25_curated-d40000?style=for-the-badge)](#-25-styles-across-6-families)
+[![Styles](https://img.shields.io/badge/styles-32_curated-d40000?style=for-the-badge)](#-32-styles-across-7-families)
 [![Zero Deps](https://img.shields.io/badge/dependencies-zero-0f6b5c?style=for-the-badge)](#-automated-anti-slop-linter)
 [![License: MIT](https://img.shields.io/badge/license-MIT-1d3fbb?style=for-the-badge)](./LICENSE)
 
@@ -23,7 +23,7 @@ Works with **Claude Code**, **Cursor**, **Codex**, **Antigravity**, **Gemini CLI
   <img src="./assets/styles-preview.png" alt="Same UI prompt rendered across all 25 aesthetic-frontend styles" width="100%" />
 </a>
 
-*One prompt ("Borrow a drill for Saturday") rendered across all 25 built-in styles in [`gallery.html`](https://htmlpreview.github.io/?https://github.com/heisenberg-611/aesthetic-frontend/blob/main/skills/aesthetic-frontend/assets/gallery.html) (click to open live preview).*
+*One prompt ("Borrow a drill for Saturday") across 25 core styles — open [`gallery.html`](https://htmlpreview.github.io/?https://github.com/heisenberg-611/aesthetic-frontend/blob/main/skills/aesthetic-frontend/assets/gallery.html) to browse all 32 styles across 7 families.*
 
 </div>
 
@@ -37,7 +37,7 @@ Ask an AI agent to "make a clean modern UI" and you already know what comes back
 
 | Default AI Output | With `aesthetic-frontend` |
 | :--- | :--- |
-| Same Inter + purple gradient look for every domain | **25 domain-matched styles** across 6 visual families |
+| Same Inter + purple gradient look for every domain | **32 domain-matched styles** across 7 visual families |
 | Generic hero + 3 identical icon cards | **Swap-tested brief** + 1 signature element from the subject's world |
 | Loads massive style guides into every turn | **Progressive disclosure**: reads only `style-index.md` + 1 chosen style file |
 | No control over spacing, drama, or motion | **11 precision dials**: `density`, `boldness`, `motion`, `theme`, `corners`, `mix` |
@@ -88,12 +88,12 @@ Or just describe what you're building in plain English — the skill picks 3 fit
 
 ---
 
-## 25 Styles Across 6 Families
+## 32 Styles Across 7 Families
 
 Every style is a compact token + layout spec in [`references/styles/`](./skills/aesthetic-frontend/references/styles) with exact CSS variables, curated Google Fonts, signature CSS, what to avoid, and its specific slop trap.
 
 <details open>
-<summary><strong>Browse all 25 styles</strong></summary>
+<summary><strong>Browse all 32 styles</strong></summary>
 
 | Family | ID | Style | Best For |
 | :--- | :--- | :--- | :--- |
@@ -117,6 +117,13 @@ Every style is a compact token + layout spec in [`references/styles/`](./skills/
 | | `y2k` | [Y2K Chrome](./skills/aesthetic-frontend/references/styles/y2k.md) | Music, fashion drops, events |
 | | `deco` | [Art Deco](./skills/aesthetic-frontend/references/styles/deco.md) | Hotels, events, premium food |
 | | `midcentury` | [Mid-Century](./skills/aesthetic-frontend/references/styles/midcentury.md) | Furniture, food, community |
+| | `arcade` | [Arcade CRT](./skills/aesthetic-frontend/references/styles/arcade.md) | Indie games, demos, retro dev tools |
+| | `cassette` | [Hi-Fi Cassette](./skills/aesthetic-frontend/references/styles/cassette.md) | Audio apps, playlists, podcasts |
+| | `web1` | [Early Web](./skills/aesthetic-frontend/references/styles/web1.md) | Personal sites, wikis, directories |
+| **Professional** | `executive` | [Executive Slate](./skills/aesthetic-frontend/references/styles/executive.md) | Consulting, enterprise B2B, reports |
+| | `docs` | [Technical Docs](./skills/aesthetic-frontend/references/styles/docs.md) | Developer platforms, APIs, SDKs |
+| | `fintech` | [Private Ledger](./skills/aesthetic-frontend/references/styles/fintech.md) | Finance, wealth, legal, compliance |
+| | `workspace` | [Precision Workspace](./skills/aesthetic-frontend/references/styles/workspace.md) | B2B SaaS, CRMs, client portals |
 | **Atmospheric** | `glass` | [Glass](./skills/aesthetic-frontend/references/styles/glass.md) | Media players, showcases |
 | | `cinematic` | [Cinematic](./skills/aesthetic-frontend/references/styles/cinematic.md) | Video & photo portfolios, trailers |
 | | `botanical` | [Botanical](./skills/aesthetic-frontend/references/styles/botanical.md) | Wellness, gardens, sustainable goods |
@@ -135,7 +142,7 @@ Pass any parameter explicitly or describe it in plain language ([`references/con
 
 | Control | Options *(default)* | What It Governs |
 | :--- | :--- | :--- |
-| `style` | Any ID from the 25 styles | Palette, typography, corners, borders, layout grammar |
+| `style` | Any ID from the 32 styles | Palette, typography, corners, borders, layout grammar |
 | `mix` | `base+accent` (e.g. `swiss+riso`) | Base sets color/type/layout; secondary lends one trait |
 | `density` | `1` airy — `5` packed *(3)* | Body size (`18px`→`14px`), section gaps (`128px`→`24px`), row heights |
 | `boldness` | `1` calm — `5` dramatic *(3)* | Type scale (`1.2`→`1.6`) and layout asymmetry |
@@ -196,11 +203,11 @@ Need an intentional exception for a specific aesthetic (like `gradient` in `glas
 │       ├── assets/
 │       │   └── gallery.html    # Interactive style picker & prompt builder
 │       ├── references/
-│       │   ├── style-index.md  # 25 styles across 6 families
+│       │   ├── style-index.md  # 32 styles across 7 families
 │       │   ├── controls.md     # 11 control specs & density/boldness scales
 │       │   ├── anti-slop.md    # Design & copy anti-patterns
 │       │   ├── custom.md       # Extract tokens from screenshots/URLs/CSS
-│       │   └── styles/*.md     # 25 self-contained style specifications
+│       │   └── styles/*.md     # 32 self-contained style specifications
 │       └── scripts/
 │           └── slop_check.py   # Zero-dependency anti-slop & contrast linter
 ├── CONTRIBUTING.md             # Guide for adding new styles & lint rules

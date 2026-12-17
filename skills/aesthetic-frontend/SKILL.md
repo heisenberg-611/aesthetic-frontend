@@ -1,6 +1,6 @@
 ---
 name: aesthetic-frontend
-description: Design and build distinctive frontend UI with 25 selectable styles, adjustable controls (density, boldness, motion, theme, corners, accent) and anti "AI slop" checks. Use whenever someone asks to build, design, restyle, polish or review a website, landing page, dashboard, portfolio, app screen or component, or says it looks generic, AI-generated, or should look better, even if they don't name a style.
+description: Design and build distinctive frontend UI with 32 selectable styles, adjustable controls (density, boldness, motion, theme, corners, accent) and anti "AI slop" checks. Use whenever someone asks to build, design, restyle, polish or review a website, landing page, dashboard, portfolio, app screen or component, or says it looks generic, AI-generated, or should look better, even if they don't name a style.
 license: MIT
 compatibility: Works with Claude Code, Cursor, Codex, Gemini CLI, Antigravity, Windsurf, and any Agent Skills compatible coding agent.
 ---

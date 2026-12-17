@@ -1,6 +1,6 @@
 # aesthetic-frontend
 
-25 curated frontend styles, 11 adjustable design controls, an interactive visual picker, and an automated anti-slop linter.
+32 curated frontend styles, 11 adjustable design controls, an interactive visual picker, and an automated anti-slop linter.
 
 1. Open `assets/gallery.html` in a browser (needs internet for Google Fonts), pick a style, dial controls, and click **Copy**.
 2. Paste that line with your request, for example:

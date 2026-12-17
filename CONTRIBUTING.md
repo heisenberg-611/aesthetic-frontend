@@ -13,7 +13,7 @@ Every style lives in a single Markdown file under `skills/aesthetic-frontend/ref
    - `## Signature CSS` — concrete CSS rules targeting `.page`, `.panel`, `.title`, `.button`, `.row`
    - `## Avoid` — habits that break the aesthetic
    - `## Slop trap` — how the style degrades into generic AI output if applied timidly
-2. **Register it in `skills/aesthetic-frontend/references/style-index.md`** under the matching family (`Clean`, `Print`, `Bold`, `Technical`, `Nostalgic`, or `Atmospheric`).
+2. **Register it in `skills/aesthetic-frontend/references/style-index.md`** under the matching family (`Clean`, `Print`, `Bold`, `Technical`, `Nostalgic`, `Professional`, or `Atmospheric`).
 3. **Add it to `skills/aesthetic-frontend/assets/gallery.html`** so users can preview and copy it visually.
 4. **Verify contrast and anti-slop rules:**
    ```bash

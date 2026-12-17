@@ -1,7 +1,7 @@
 {
   "name": "aesthetic-frontend",
   "displayName": "Aesthetic Frontend",
-  "description": "Design and build distinctive frontend UI with 25 curated styles, adjustable dial controls, an interactive visual picker, and an automated anti-AI-slop linter.",
+  "description": "Design and build distinctive frontend UI with 32 curated styles, adjustable dial controls, an interactive visual picker, and an automated anti-AI-slop linter.",
   "version": "1.0.0",
   "author": {
     "name": "heisenberg-611"
